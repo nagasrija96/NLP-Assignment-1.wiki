@@ -75,13 +75,13 @@ Yes, we can provide different visualization for frequency distribution. With the
 `plt.show()`
 
 
-          ##  Before Removing Stop words     
+## Before Removing Stop words     
 ![](https://github.com/nagasrija96/NLP-Assignment-1/blob/main/After%20Removing%20Stop%20words.png)
 
-          ## After Removing Stop words
+## After Removing Stop words
 ![](https://github.com/nagasrija96/NLP-Assignment-1/blob/main/Before%20removing%20Stop%20words.png)
         
-         ## Visualization
+## Visualization
 
 
 
