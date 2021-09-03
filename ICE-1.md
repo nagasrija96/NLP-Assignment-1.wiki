@@ -11,6 +11,7 @@
 Stop words are commonly used in a language. Stop words commonly are “a”, “the”, “is”, “are”, etc. Stop words are commonly used in text mining and Natural Language Processing to eliminate any commonly used words. Stop words are used to eliminate unimportant words, thereby focusing on the important words. 
 •	Stopwords aren’t necessary as they do not help in finding the real context or meaning of the sentence. Also, these words can be removed without any negative impact on the final output.
 •	Removing stopwords can help in improving the performance as there are fewer and only meaningful words left. Thus, it could increase classification accuracy.
+
 2) Based on high-frequency words what information you can extract from the graph?
 
 High-frequency words are the words or tokens which appear most often in a text. The information we can extract from the graph by high-frequency words and using python is we can visualize the graph which words or tokens have appeared most in the graph. By this, we can visualize the words that had appeared the most and the least from the graph. Graphs help in scanning and comparing frequencies with a single pictorial interpretation of the entire distribution of the variable.
