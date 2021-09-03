@@ -20,6 +20,7 @@ High-frequency words are the words or tokens which appear most often in a text. 
 
 Yes, we can provide different visualization for frequency distribution. With the help of histograms, bar graphs, charts, we can visualize frequency distribution. In Histograms we can visualize a frequency distribution of one category, it helps in identifying its value in each time interval.
 
+## Code
 `import urllib.request`
 `from bs4 import BeautifulSoup`
 `import nltk`
