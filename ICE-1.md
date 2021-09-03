@@ -1,9 +1,9 @@
-		# Natural Language Processing, CSCE-4290/5290
+# Natural Language Processing, CSCE-4290/5290
 
-							Team Members: Naga Srija Guntupalli
-									   Pratyusha Daroor
-									    Likitha Chamakura
-									    Sowrab Sahini
+							      Team Members:   Naga Srija Guntupalli
+									      Pratyusha Daroor
+									      Likitha Chamakura
+									      Sowrab Sahini
 
 
 ## 1)Why we use stopwords? Why stopwords are not necessary for NLP frequency distribution.
