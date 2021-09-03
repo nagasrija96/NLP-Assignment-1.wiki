@@ -4,7 +4,7 @@
 									      Pratyusha Daroor
 									      Likitha Chamakura
 									      Sowrab Sahini
-
+# Questions
 
 ## 1)Why we use stopwords? Why stopwords are not necessary for NLP frequency distribution.
 
