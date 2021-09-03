@@ -83,7 +83,7 @@ Yes, we can provide different visualization for frequency distribution. With the
 ![](https://github.com/nagasrija96/NLP-Assignment-1/blob/main/Before%20removing%20Stop%20words.png)
         
 ## Visualization
-https://github.com/nagasrija96/NLP-Assignment-1/blob/main/Visualization.png
+![](https://github.com/nagasrija96/NLP-Assignment-1/blob/main/Visualization.png)
 
 
 
